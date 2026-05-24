@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="96.689" tests="5" skipped="0" failures="0" errors="0">
+<testcase classname="Login Module" name="Valid Login" time="23.552">
+<system-out><![CDATA[
+When user login with username "Admin" and password "admin123"...............passed
+Then dashboard page should display..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Module" name="Login with invalid username" time="21.253">
+<system-out><![CDATA[
+When user login with username "WrongUser" and password "admin123"...........passed
+Then invalid credential message should display..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Module" name="Login with invalid password" time="21.79">
+<system-out><![CDATA[
+When user login with username "Admin" and password "wrong123"...............passed
+Then invalid credential message should display..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Module" name="Login with blank credentials" time="18.57">
+<system-out><![CDATA[
+When user login with username "" and password ""............................passed
+Then required message should display........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Module" name="Verify login page UI elements" time="11.145">
+<system-out><![CDATA[
+Then login page elements should display.....................................passed
+]]></system-out>
+</testcase>
+</testsuite>
