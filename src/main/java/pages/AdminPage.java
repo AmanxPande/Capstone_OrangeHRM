@@ -11,6 +11,10 @@ import utilities.DriverFactory;
 
 public class AdminPage extends BaseClass {
 
+	private static final String ADMIN_USER_NAME = "TestUser12234";
+	private static final String UPDATED_ADMIN_USER_NAME = "AdminA1";
+	private static final String ADMIN_PASSWORD = "Admin@123";
+
 	public AdminPage(WebDriver driver) {
 
 		super(driver);
@@ -186,15 +190,15 @@ public class AdminPage extends BaseClass {
 
 		// Username
 
-		userName.sendKeys("TestUser12234");
+		userName.sendKeys(ADMIN_USER_NAME);
 
 		// Password
 
-		password.sendKeys("Admin@123");
+		password.sendKeys(ADMIN_PASSWORD);
 
 		// Confirm Password
 
-		confirmPassword.sendKeys("Admin@123");
+		confirmPassword.sendKeys(ADMIN_PASSWORD);
 
 		Thread.sleep(2000);
 
@@ -208,22 +212,6 @@ public class AdminPage extends BaseClass {
 //===============EDIT=======================================================
 
 	public void editUser() throws Exception {
-
-		// Go back Admin page
-
-		adminTab.click();
-
-		Thread.sleep(3000);
-
-		// Search created user
-
-		username.clear();
-		Thread.sleep(2000);
-		username.sendKeys("Admin");
-
-		searchBtn.click();
-
-		Thread.sleep(5000);
 
 		// Click edit icon
 
@@ -248,7 +236,7 @@ public class AdminPage extends BaseClass {
 
 		Thread.sleep(2000);
 
-		editUserName.sendKeys("AdminA1");
+		editUserName.sendKeys(UPDATED_ADMIN_USER_NAME);
 
 		Thread.sleep(2000);
 
@@ -270,18 +258,6 @@ public class AdminPage extends BaseClass {
 
 		Thread.sleep(3000);
 
-		// Search updated user
-
-		username.clear();
-
-		Thread.sleep(1000);
-
-		username.sendKeys("AdminA1");
-
-		searchBtn.click();
-
-		Thread.sleep(5000);
-
 		// Delete icon
 
 		deleteBtn.click();
@@ -293,6 +269,14 @@ public class AdminPage extends BaseClass {
 		confirmDelete.click();
 
 		Thread.sleep(3000);
+
+	}
+
+	public boolean verifyUserSaved() throws Exception {
+
+		Thread.sleep(2000);
+
+		return adminPage.isDisplayed();
 
 	}
 

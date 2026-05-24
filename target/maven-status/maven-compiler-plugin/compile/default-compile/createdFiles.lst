@@ -1,0 +1,10 @@
+base\BaseClass.class
+pages\LoginPage.class
+pages\PIMPage.class
+utilities\ConfigReader.class
+pages\LogoutPage.class
+utilities\DriverFactory.class
+pages\AdminPage.class
+utilities\ScreenshotUtil.class
+pages\ForgotPasswordPage.class
+pages\MyInfoPage.class

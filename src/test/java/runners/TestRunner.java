@@ -11,7 +11,7 @@ import io.cucumber.testng.CucumberOptions;
 				"hooks"
 		},
 		
-				tags = "@Login",
+				//tags = "@Login",
 	    //tags="@ForgotPassword",
 			//tags ="@AddEditDelete",
 		//tags = "@Admin",
@@ -22,10 +22,10 @@ import io.cucumber.testng.CucumberOptions;
 	//	tags = "@EditEmployee",
 				
 //tags = "@DeleteEmployee",
-		
+		//tags = "@DeleteUser",
 		//		tags = "@ContactDetails",
 		//tags = "@Logout",
-	//	tags="@Smoke",  //to run all the scenarios
+	tags="@Smoke",  //to run all the scenarios
 		
 		plugin = {
 				"pretty",

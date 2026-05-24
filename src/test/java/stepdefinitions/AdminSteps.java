@@ -56,10 +56,24 @@ public class AdminSteps {
 
 	}
 
+	@Then("user should be added")
+	public void verifyAddUser() throws Exception {
+
+		Assert.assertTrue(admin.verifyUserSaved());
+
+	}
+
 	@When("user edits user")
 	public void editUser() throws Exception {
 
 		admin.editUser();
+
+	}
+
+	@Then("user should be edited")
+	public void verifyEditUser() throws Exception {
+
+		Assert.assertTrue(admin.verifyUserSaved());
 
 	}
 

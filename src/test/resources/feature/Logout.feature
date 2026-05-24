@@ -1,3 +1,4 @@
+@Smoke
 @Logout
 
 Feature: Logout Module
